@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Softnix InsightOCR | Private AI Stack for Enterprise Thailand</title>
+    <meta name="description" content="Complete Private AI Stack for Enterprise Thailand. ระบบ AI ครบวงจรจากฐานข้อมูลสู่การทำงานอัตโนมัติ" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Sarabun', 'Inter', 'sans-serif'],
+            },
+            colors: {
+              softnix: {
+                dark: '#1E3A8A', // Data Blue
+                primary: '#066ACF', // Infrastructure Blue
+                success: '#10B981', // Automation Green
+                accent: '#8B5CF6', // Agent Purple
+                danger: '#EF4444', // Innovation Red
+                warning: '#FF914D', // Security Orange
+              }
+            },
+            perspective: {
+              '1000': '1000px',
+              '2000': '2000px',
+            },
+            animation: {
+              'scan': 'scan 3s ease-in-out infinite',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              scan: {
+                '0%, 100%': { top: '0%', opacity: '0.8' },
+                '50%': { top: '95%', opacity: '0.4' },
+              }
+            }
+          }
+        },
+        plugins: [
+          function ({ addUtilities }) {
+            const newUtilities = {
+              '.perspective-1000': {
+                perspective: '1000px',
+              },
+              '.perspective-2000': {
+                perspective: '2000px',
+              },
+              '.preserve-3d': {
+                transformStyle: 'preserve-3d',
+              },
+              '.rotate-y-12': {
+                transform: 'rotateY(12deg)',
+              },
+              '.rotate-y--12': {
+                transform: 'rotateY(-12deg)',
+              },
+               '.rotate-x-6': {
+                transform: 'rotateX(6deg)',
+              },
+              '.translate-z-10': {
+                transform: 'translateZ(10px)',
+              },
+               '.translate-z-20': {
+                transform: 'translateZ(20px)',
+              },
+               '.translate-z-30': {
+                transform: 'translateZ(30px)',
+              },
+            }
+            addUtilities(newUtilities, ['responsive', 'hover'])
+          }
+        ]
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Sarabun', 'Inter', sans-serif;
+        scroll-behavior: smooth;
+      }
+      .glass-nav {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
