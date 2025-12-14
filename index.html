@@ -1,103 +1,1103 @@
 <!DOCTYPE html>
 <html lang="th">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Softnix InsightOCR | Private AI Stack for Enterprise Thailand</title>
-    <meta name="description" content="Complete Private AI Stack for Enterprise Thailand. ระบบ AI ครบวงจรจากฐานข้อมูลสู่การทำงานอัตโนมัติ" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: {
-              sans: ['Sarabun', 'Inter', 'sans-serif'],
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Softnix InsightOCR | Private AI Stack for Enterprise Thailand</title>
+  <meta name="description"
+    content="Complete Private AI Stack for Enterprise Thailand. ระบบ AI ครบวงจรจากฐานข้อมูลสู่การทำงานอัตโนมัติ" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Sarabun', 'Poppins', 'sans-serif'],
+            display: ['Poppins', 'Sarabun', 'sans-serif'],
+          },
+          colors: {
+            softnix: {
+              dark: '#0d1b2a',
+              primary: '#2786c2',
+              success: '#a9cb2e',
+              accent: '#fdc70c',
+              danger: '#d67020',
+              warning: '#f3903f',
+              surface: '#f8f9fa',
+              slate: '#415a77',
+            }
+          },
+          perspective: {
+            '1000': '1000px',
+            '2000': '2000px',
+          },
+          animation: {
+            'scan': 'scan 3s ease-in-out infinite',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'spin-slow': 'spin 6s linear infinite',
+          },
+          keyframes: {
+            scan: {
+              '0%, 100%': { top: '0%', opacity: '0.8' },
+              '50%': { top: '95%', opacity: '0.4' },
             },
-            colors: {
-              softnix: {
-                dark: '#1E3A8A', // Data Blue
-                primary: '#066ACF', // Infrastructure Blue
-                success: '#10B981', // Automation Green
-                accent: '#8B5CF6', // Agent Purple
-                danger: '#EF4444', // Innovation Red
-                warning: '#FF914D', // Security Orange
-              }
-            },
-            perspective: {
-              '1000': '1000px',
-              '2000': '2000px',
-            },
-            animation: {
-              'scan': 'scan 3s ease-in-out infinite',
-              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-            },
-            keyframes: {
-              scan: {
-                '0%, 100%': { top: '0%', opacity: '0.8' },
-                '50%': { top: '95%', opacity: '0.4' },
-              }
+            spin: {
+              from: { transform: 'rotate(0deg)' },
+              to: { transform: 'rotate(360deg)' },
             }
           }
-        },
-        plugins: [
-          function ({ addUtilities }) {
-            const newUtilities = {
-              '.perspective-1000': {
-                perspective: '1000px',
-              },
-              '.perspective-2000': {
-                perspective: '2000px',
-              },
-              '.preserve-3d': {
-                transformStyle: 'preserve-3d',
-              },
-              '.rotate-y-12': {
-                transform: 'rotateY(12deg)',
-              },
-              '.rotate-y--12': {
-                transform: 'rotateY(-12deg)',
-              },
-               '.rotate-x-6': {
-                transform: 'rotateX(6deg)',
-              },
-              '.translate-z-10': {
-                transform: 'translateZ(10px)',
-              },
-               '.translate-z-20': {
-                transform: 'translateZ(20px)',
-              },
-               '.translate-z-30': {
-                transform: 'translateZ(30px)',
-              },
-            }
-            addUtilities(newUtilities, ['responsive', 'hover'])
-          }
-        ]
-      }
-    </script>
-    <style>
-      body {
-        font-family: 'Sarabun', 'Inter', sans-serif;
-        scroll-behavior: smooth;
-      }
-      .glass-nav {
-        background: rgba(255, 255, 255, 0.9);
-        backdrop-filter: blur(10px);
-      }
-    </style>
-  <script type="importmap">
-{
-  "imports": {
-    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
-    "react": "https://aistudiocdn.com/react@^19.2.1",
-    "react/": "https://aistudiocdn.com/react@^19.2.1/"
-  }
-}
-</script>
+        }
+      },
+      plugins: [
+        function ({ addUtilities }) {
+          const newUtilities = {
+            '.perspective-1000': { perspective: '1000px' },
+            '.perspective-2000': { perspective: '2000px' },
+            '.preserve-3d': { transformStyle: 'preserve-3d' },
+            '.rotate-y-12': { transform: 'rotateY(12deg)' },
+            '.rotate-y--12': { transform: 'rotateY(-12deg)' },
+            '.rotate-x-6': { transform: 'rotateX(6deg)' },
+            '.translate-z-10': { transform: 'translateZ(10px)' },
+            '.translate-z-20': { transform: 'translateZ(20px)' },
+            '.translate-z-30': { transform: 'translateZ(30px)' },
+          };
+          addUtilities(newUtilities, ['responsive', 'hover']);
+        }
+      ]
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Sarabun', 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      background: #f8f9fa;
+      color: #1b263b;
+    }
+
+    section {
+      scroll-margin-top: 96px;
+    }
+  </style>
 </head>
-  <body>
-    <div id="root"></div>
-  </body>
+
+<body
+  class="min-h-screen bg-[var(--softnix-surface,#f8f9fa)] text-slate-900 font-sans selection:bg-softnix-accent/30 selection:text-softnix-dark">
+  <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center gap-3 cursor-pointer group font-display select-none">
+          <div class="flex items-baseline leading-none transition-transform group-hover:scale-105 duration-300">
+            <span class="text-3xl font-bold text-slate-900 tracking-tight">Insight</span>
+            <span class="text-3xl font-bold text-[#F3903F] tracking-tight">OCR</span>
+          </div>
+          <div class="h-8 w-0.5 bg-slate-300 rounded-full mx-1"></div>
+          <div class="flex items-center transition-transform group-hover:scale-105 duration-300 delay-75">
+            <span class="text-xl font-bold text-softnix-primary tracking-wide">By Softnix</span>
+          </div>
+        </div>
+
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#features"
+            class="text-base font-medium transition-colors hover:text-softnix-primary text-slate-700">คุณสมบัติ</a>
+          <a href="#solutions"
+            class="text-base font-medium transition-colors hover:text-softnix-primary text-slate-700">โซลูชัน</a>
+          <a href="#comparison"
+            class="text-base font-medium transition-colors hover:text-softnix-primary text-slate-700">เปรียบเทียบ</a>
+          <a href="#use-cases"
+            class="text-base font-medium transition-colors hover:text-softnix-primary text-slate-700">การใช้งานจริง</a>
+          <a href="#contact"
+            class="bg-gradient-to-r from-softnix-accent to-softnix-success text-softnix-dark px-6 py-2.5 rounded-full text-base font-semibold hover:brightness-105 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 border border-softnix-success/40">นัดหมาย
+            Demo</a>
+        </div>
+
+        <div class="md:hidden flex items-center">
+          <button id="menuButton" class="text-slate-600 hover:text-softnix-dark focus:outline-none"
+            aria-label="Toggle menu">
+            <span class="menu-open" data-lucide="menu"></span>
+            <span class="menu-close hidden" data-lucide="x"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu"
+      class="md:hidden absolute top-full left-0 w-full bg-white shadow-lg py-4 px-4 flex flex-col space-y-4 hidden">
+      <a href="#features" class="text-slate-700 hover:text-softnix-primary font-medium block text-lg"
+        data-close-menu>คุณสมบัติ</a>
+      <a href="#solutions" class="text-slate-700 hover:text-softnix-primary font-medium block text-lg"
+        data-close-menu>โซลูชัน</a>
+      <a href="#comparison" class="text-slate-700 hover:text-softnix-primary font-medium block text-lg"
+        data-close-menu>เปรียบเทียบ</a>
+      <a href="#use-cases" class="text-slate-700 hover:text-softnix-primary font-medium block text-lg"
+        data-close-menu>การใช้งานจริง</a>
+      <a href="#contact"
+        class="bg-gradient-to-r from-softnix-accent to-softnix-success text-softnix-dark px-6 py-3 rounded-lg text-center font-semibold block border border-softnix-success/40 hover:brightness-105"
+        data-close-menu>นัดหมาย Demo</a>
+    </div>
+  </nav>
+
+  <main>
+    <section
+      class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-gradient-to-br from-[#fff7e0] via-[#f6fbeb] to-[#e9f5ff]">
+      <div
+        class="absolute top-0 right-0 w-1/2 h-full bg-softnix-primary/10 skew-x-12 translate-x-20 pointer-events-none">
+      </div>
+      <div class="absolute bottom-0 left-0 w-64 h-64 bg-softnix-accent/30 rounded-full blur-3xl pointer-events-none">
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="text-left space-y-8">
+            <div
+              class="inline-flex items-center px-4 py-2 rounded-full bg-softnix-accent/20 text-softnix-dark border border-softnix-accent/50 shadow-sm">
+              <span class="animate-pulse w-2 h-2 bg-softnix-success rounded-full mr-2"></span>
+              <span class="text-sm font-semibold tracking-wide uppercase">Intelligent Applications</span>
+            </div>
+
+            <h1 class="text-4xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
+              เปลี่ยนเอกสารเป็นข้อมูล<br />อัจฉริยะ ปลอดภัย 100% ด้วย
+              <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-softnix-accent via-softnix-success to-softnix-primary">
+                Private AI
+              </span>
+            </h1>
+
+            <p class="text-lg text-slate-600 max-w-xl leading-relaxed">
+              ลดเวลาทำงานเอกสาร 70% และขจัดความผิดพลาดด้วยแพลตฟอร์ม <strong>InsightOCR</strong>
+              ระบบสกัดข้อมูลอัตโนมัติที่เข้าใจบริบทภาษาไทย และเก็บข้อมูลความลับของคุณไว้ในองค์กรอย่างเบ็ดเสร็จ
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="#contact"
+                class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-softnix-dark transition-all duration-200 bg-gradient-to-r from-softnix-accent to-softnix-success rounded-lg hover:brightness-105 shadow-lg hover:shadow-softnix-success/30">
+                เริ่มต้นใช้งาน
+                <span class="ml-2" data-lucide="arrow-right"></span>
+              </a>
+              <a href="#solutions"
+                class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-softnix-dark transition-all duration-200 bg-white border border-softnix-primary/30 rounded-lg hover:bg-softnix-primary/5 hover:border-softnix-primary/60">
+                ดูโซลูชัน
+              </a>
+            </div>
+
+            <div class="pt-8 flex items-center gap-6 text-sm text-slate-500 font-medium">
+              <div class="flex items-center gap-2">
+                <span class="text-softnix-success" data-lucide="shield"></span>
+                <span>Enterprise Secure</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-softnix-warning" data-lucide="zap"></span>
+                <span>GenAI Powered</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative lg:ml-auto w-full max-w-xl perspective-2000 group">
+            <div
+              class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-tr from-softnix-accent/30 via-softnix-success/25 to-transparent blur-3xl opacity-60 pointer-events-none group-hover:opacity-80 transition-opacity duration-700">
+            </div>
+
+            <div
+              class="relative transform transition-transform duration-700 md:rotate-y-[-12deg] md:rotate-x-[6deg] md:group-hover:rotate-0 md:group-hover:scale-105 preserve-3d">
+              <div
+                class="relative rounded-xl bg-slate-900/90 backdrop-blur-md p-1 shadow-2xl border border-slate-700/50">
+                <div
+                  class="h-8 bg-slate-800/80 border-b border-slate-700 flex items-center px-4 justify-between rounded-t-lg">
+                  <div class="flex gap-2">
+                    <div class="w-2.5 h-2.5 rounded-full bg-red-500/80"></div>
+                    <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></div>
+                    <div class="w-2.5 h-2.5 rounded-full bg-green-500/80"></div>
+                  </div>
+                  <div class="text-[10px] font-mono text-slate-400 flex items-center gap-2">
+                    <span class="text-softnix-primary animate-pulse" data-lucide="scan-line"
+                      style="width:12px;height:12px;"></span>
+                    OCR_PIPELINE_V3.RUNNING
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 h-64 sm:h-80 bg-slate-900 rounded-b-lg overflow-hidden">
+                  <div class="relative border-r border-slate-700 bg-slate-800/50 overflow-hidden">
+                    <img
+                      src="https://images.unsplash.com/photo-1628102491629-778571d893a3?q=80&w=1000&auto=format&fit=crop"
+                      alt="Scanning Document"
+                      class="w-full h-full object-cover opacity-60 mix-blend-overlay grayscale contrast-125" />
+                    <div
+                      class="absolute left-0 w-full h-1 bg-gradient-to-r from-transparent via-softnix-primary to-transparent shadow-[0_0_20px_rgba(6,106,207,1)] animate-scan z-10">
+                    </div>
+                    <div
+                      class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:20px_20px]">
+                    </div>
+
+                    <div
+                      class="absolute top-[20%] left-[10%] w-[40%] h-[8%] border border-softnix-success/70 bg-softnix-success/10 rounded-sm animate-pulse">
+                      <div class="absolute -top-4 left-0 text-[8px] bg-softnix-success text-slate-900 px-1 font-bold">
+                        INVOICE_ID</div>
+                    </div>
+                    <div
+                      class="absolute top-[35%] left-[10%] w-[30%] h-[6%] border border-softnix-accent/70 bg-softnix-accent/10 rounded-sm animate-pulse delay-75">
+                    </div>
+                    <div
+                      class="absolute bottom-[20%] right-[10%] w-[30%] h-[10%] border border-softnix-warning/70 bg-softnix-warning/10 rounded-sm animate-pulse delay-150">
+                      <div class="absolute -top-4 right-0 text-[8px] bg-softnix-warning text-slate-900 px-1 font-bold">
+                        TOTAL_AMT</div>
+                    </div>
+                  </div>
+
+                  <div class="bg-[#0f172a] p-4 font-mono text-[10px] sm:text-xs overflow-hidden relative">
+                    <div
+                      class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-5 pointer-events-none">
+                    </div>
+                    <div class="flex items-center justify-between mb-4 border-b border-slate-800 pb-2">
+                      <span class="text-slate-500">Output.json</span>
+                      <span
+                        class="text-softnix-success flex items-center gap-1 text-[9px] border border-softnix-success/30 px-2 py-0.5 rounded-full bg-softnix-success/10">
+                        <div class="w-1.5 h-1.5 rounded-full bg-softnix-success animate-pulse"></div>
+                        CONFIDENCE 98.5%
+                      </span>
+                    </div>
+
+                    <div class="space-y-2 text-slate-300">
+                      <div class="flex"><span class="text-purple-400 mr-2">"doc_type"</span>: <span
+                          class="text-green-400 ml-2">"invoice"</span>,</div>
+                      <div class="flex"><span class="text-purple-400 mr-2">"vendor"</span>: <span
+                          class="text-yellow-200 ml-2">"Softnix Tech"</span>,</div>
+                      <div class="flex"><span class="text-purple-400 mr-2">"date"</span>: <span
+                          class="text-blue-300 ml-2">"2024-12-05"</span>,</div>
+                      <div class="flex flex-col">
+                        <span class="text-purple-400">"line_items"</span>: [
+                        <div class="pl-4 text-slate-500">{ "desc": "Server Grade A", "qty": 2 },</div>
+                        <div class="pl-4 text-slate-500">{ "desc": "Setup Fee", "qty": 1 }</div>
+                        ]
+                      </div>
+                      <div class="mt-4 p-2 bg-slate-800/50 rounded border border-slate-700/50 animate-pulse-slow">
+                        <div class="text-slate-500 text-[9px] uppercase mb-1">Total Amount</div>
+                        <div class="text-lg font-bold text-white tracking-wider">฿ 150,000.00</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="absolute -right-6 top-10 md:translate-x-10 transition-transform duration-700 delay-100">
+                <div
+                  class="bg-white/95 backdrop-blur-md p-3 pr-5 rounded-xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.2)] border border-slate-100 flex items-center gap-3">
+                  <div class="bg-softnix-primary/10 p-2 rounded-lg text-softnix-primary animate-spin-slow">
+                    <span data-lucide="file-search"></span>
+                  </div>
+                  <div>
+                    <div class="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Status</div>
+                    <div class="font-bold text-slate-800 text-sm">Extracting...</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="absolute -left-2 bottom-12 md:-translate-x-5 transition-transform duration-700 delay-200">
+                <div
+                  class="bg-white/95 backdrop-blur-md p-3 pr-5 rounded-xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.2)] border border-slate-100 flex items-center gap-3">
+                  <div class="bg-softnix-success/10 p-2 rounded-lg text-softnix-success">
+                    <span data-lucide="check-circle-2"></span>
+                  </div>
+                  <div>
+                    <div class="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Accuracy</div>
+                    <div class="font-bold text-slate-800 text-sm">High Precision</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-4xl mx-auto mb-16">
+          <h2 class="text-softnix-primary font-bold tracking-wide uppercase text-sm mb-3">
+            Key Features
+          </h2>
+          <h3 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6 leading-tight">
+            เทคโนโลยีอัจฉริยะเพื่อการจัดการเอกสารที่เหนือกว่า<br />
+            <span class="text-lg md:text-xl font-medium text-slate-500 block mt-2">(Intelligent Technology for Superior
+              Document Processing)</span>
+          </h3>
+          <p class="text-lg text-slate-600">
+            ลดงาน Manual ที่ซ้ำซากด้วยฟีเจอร์ที่ออกแบบมาเพื่อธุรกิจไทยโดยเฉพาะ
+            เพิ่มความแม่นยำและความปลอดภัยให้ข้อมูลสำคัญของคุณ
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Feature 1 -->
+          <div
+            class="group p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:border-softnix-primary/30 hover:shadow-xl hover:shadow-softnix-primary/5 transition-all duration-300">
+            <div
+              class="w-14 h-14 rounded-xl bg-white shadow-sm flex items-center justify-center mb-6 text-softnix-primary group-hover:scale-110 transition-transform duration-300">
+              <span data-lucide="scan-search"></span>
+            </div>
+            <h4 class="text-2xl font-bold text-slate-900 mb-2">Multi-Engine OCR & AI Agent</h4>
+            <p class="text-softnix-primary font-medium italic mb-6">"อ่านแม่นยำ เข้าใจบริบท แม้เอกสารซับซ้อน"</p>
+            <ul class="space-y-4 text-slate-600">
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-primary flex-shrink-0"></span>
+                <span><strong>Intelligent Extraction:</strong> ผสานพลัง OCR Engines เข้ากับ AI Agent
+                  เพื่อให้การสกัดข้อมูลภาษาไทยและอังกฤษได้อย่างฉลาดและแม่นยำ</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-primary flex-shrink-0"></span>
+                <span><strong>Flexible Schema:</strong> รองรับการสร้าง Schema สำหรับเอกสารหลากหลายประเภท ไม่ว่าจะเป็น
+                  ใบเสนอราคา, สัญญา, หรือใบกำกับภาษี โดยไม่ยึดติดกับ Template เดิมๆ พร้อมระบบที่ออกแบบที่ง่าย
+                  ใครๆก็ทำได้</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-primary flex-shrink-0"></span>
+                <span><strong>Context Understanding:</strong> AI ไม่ใช่แค่อ่านตัวอักษร แต่ "เข้าใจ"
+                  ความหมายของฟิลด์ข้อมูล (Field-specific Prompts) ทำให้สกัดข้อมูลที่ซับซ้อน เช่น ตารางสินค้า
+                  (Array/Table) ได้อย่างถูกต้อง</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Feature 2 -->
+          <div
+            class="group p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:border-softnix-primary/30 hover:shadow-xl hover:shadow-softnix-primary/5 transition-all duration-300">
+            <div
+              class="w-14 h-14 rounded-xl bg-white shadow-sm flex items-center justify-center mb-6 text-softnix-success group-hover:scale-110 transition-transform duration-300">
+              <span data-lucide="shield-check"></span>
+            </div>
+            <h4 class="text-2xl font-bold text-slate-900 mb-2">Advanced Validation & Compliance Guardrails</h4>
+            <p class="text-softnix-success font-medium italic mb-6">"ตรวจสอบอัตโนมัติ
+              ลดความผิดพลาดของมนุษย์ให้เป็นศูนย์"</p>
+            <ul class="space-y-4 text-slate-600">
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-success flex-shrink-0"></span>
+                <span><strong>Cross-Document Validation:</strong> ระบบเปรียบเทียบความสอดคล้องระหว่างเอกสารให้อัตโนมัติ
+                  เช่น ตรวจสอบว่าเลขที่ PO ในใบกำกับภาษี ตรงกับใบสั่งซื้อจริงหรือไม่</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-success flex-shrink-0"></span>
+                <span><strong>Compliance Rules:</strong> กำหนดกฎการตรวจสอบทางบัญชีและภาษีได้เอง (เช่น ตรวจสอบ VAT 7%)
+                  ระบบจะแจ้งเตือนทันทีหากพบค่าที่ผิดปกติหรือต่ำกว่าเกณฑ์ Baseline</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-success flex-shrink-0"></span>
+                <span><strong>Confidence Scoring:</strong> แสดงระดับความมั่นใจ (Confidence Score) ในทุกฟิลด์ข้อมูล
+                  พร้อมระบบไฮไลท์สี (เขียว/เหลือง/แดง) เพื่อช่วยให้ผู้ใช้โฟกัสเฉพาะจุดที่ต้องตรวจสอบ</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Feature 3 -->
+          <div
+            class="group p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:border-softnix-primary/30 hover:shadow-xl hover:shadow-softnix-primary/5 transition-all duration-300">
+            <div
+              class="w-14 h-14 rounded-xl bg-white shadow-sm flex items-center justify-center mb-6 text-softnix-warning group-hover:scale-110 transition-transform duration-300">
+              <span data-lucide="lock"></span>
+            </div>
+            <h4 class="text-2xl font-bold text-slate-900 mb-2">100% Private AI & Enterprise Security</h4>
+            <p class="text-softnix-warning font-medium italic mb-6">"ข้อมูลความลับ ปลอดภัยสูงสุด
+              อยู่ภายใต้การควบคุมของคุณ"</p>
+            <ul class="space-y-4 text-slate-600">
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-warning flex-shrink-0"></span>
+                <span><strong>Private Infrastructure:</strong> ทำงานบน Private Gen AI Stack
+                  ข้อมูลทั้งหมดจะถูกประมวลผลและจัดเก็บภายใน Local Filesystem หรือ Object Storage ขององค์กร
+                  มั่นใจได้เรื่อง Data Privacy</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-warning flex-shrink-0"></span>
+                <span><strong>Role-Based Access:</strong> ควบคุมการเข้าถึงข้อมูลอย่างรัดกุมด้วยระบบ Role-Based Access
+                  Control (RBAC) แยกสิทธิ์ตามแผนก (Department Isolation)</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-warning flex-shrink-0"></span>
+                <span><strong>Secure Authentication:</strong> ปลอดภัยด้วยระบบล็อกอินแบบ JWT, การเข้ารหัสข้อมูลสำคัญ
+                  (Data Encryption), และ Audit Logging สำหรับตรวจสอบการใช้งานย้อนหลัง</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Feature 4 -->
+          <div
+            class="group p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:border-softnix-primary/30 hover:shadow-xl hover:shadow-softnix-primary/5 transition-all duration-300">
+            <div
+              class="w-14 h-14 rounded-xl bg-white shadow-sm flex items-center justify-center mb-6 text-softnix-accent group-hover:scale-110 transition-transform duration-300">
+              <span data-lucide="workflow"></span>
+            </div>
+            <h4 class="text-2xl font-bold text-slate-900 mb-2">Seamless Workflow & Integration</h4>
+            <p class="text-softnix-accent font-medium italic mb-6">"ทำงานลื่นไหล เชื่อมต่อทุกระบบธุรกิจอย่างไร้รอยต่อ"
+            </p>
+            <ul class="space-y-4 text-slate-600">
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-accent flex-shrink-0"></span>
+                <span><strong>End-to-End Workflow:</strong> บริหารจัดการงานครบวงจรในที่เดียว ตั้งแต่การอัปโหลดไฟล์,
+                  ตรวจสอบ (Review), ไปจนถึงการอนุมัติ ด้วย UI ที่ใช้งานง่ายและลดภาระสมอง (Cognitive Load)</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-accent flex-shrink-0"></span>
+                <span><strong>Automated Actions:</strong> ส่งข้อมูลที่สกัดแล้วไปยังระบบ ERP, CRM หรือ AI Automation
+                  ปลายทางผ่าน Webhook และ API Integration ได้ทันทีที่งานเสร็จสมบูรณ์</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-softnix-accent flex-shrink-0"></span>
+                <span><strong>Versatile Export:</strong> รองรับการ Export ข้อมูลได้หลากหลายรูปแบบตามความต้องการใช้งาน
+                  ทั้ง Excel, JSON, CSV หรือรายงานสรุปแบบ PDF</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solutions" class="py-24 bg-white border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <span class="text-softnix-success font-bold tracking-wider uppercase text-xs mb-2 block">Simple Workflow to
+            Actionable Data</span>
+          <h2 class="text-3xl font-bold text-slate-900">ขั้นตอนง่ายๆ เปลี่ยนเอกสารเป็นข้อมูลพร้อมใช้</h2>
+        </div>
+
+        <div class="relative">
+          <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-slate-100 -translate-y-1/2 z-0"></div>
+          <div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative z-10">
+            <!-- Step 1 -->
+            <div class="flex flex-col items-center text-center group">
+              <div
+                class="w-16 h-16 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-400 mb-4 group-hover:border-softnix-primary group-hover:text-softnix-primary transition-all duration-300 shadow-sm group-hover:shadow-md">
+                <span data-lucide="settings"></span>
+              </div>
+              <h3 class="font-bold text-slate-900 mb-1 text-lg">1. กำหนดฟิลด์ข้อมูล</h3>
+              <p class="text-sm text-slate-500">เลือกข้อมูลที่ต้องการสกัด พร้อมกำหนดเงื่อนไขตรวจสอบได้เอง</p>
+            </div>
+            <!-- Step 2 -->
+            <div class="flex flex-col items-center text-center group">
+              <div
+                class="w-16 h-16 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-400 mb-4 group-hover:border-softnix-primary group-hover:text-softnix-primary transition-all duration-300 shadow-sm group-hover:shadow-md">
+                <span data-lucide="upload-cloud"></span>
+              </div>
+              <h3 class="font-bold text-slate-900 mb-1 text-lg">2. อัปโหลดเอกสาร</h3>
+              <p class="text-sm text-slate-500">รองรับทั้ง PDF และรูปภาพ ลากวางทีละหลายไฟล์ได้ทันที</p>
+            </div>
+            <!-- Step 3 -->
+            <div class="flex flex-col items-center text-center group">
+              <div
+                class="w-16 h-16 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-400 mb-4 group-hover:border-softnix-primary group-hover:text-softnix-primary transition-all duration-300 shadow-sm group-hover:shadow-md">
+                <span data-lucide="cpu"></span>
+              </div>
+              <h3 class="font-bold text-slate-900 mb-1 text-lg">3. สกัดข้อมูลอัตโนมัติ</h3>
+              <p class="text-sm text-slate-500">ผสานพลัง OCR และ AI Agent อ่านแม่นยำแม้เอกสารซับซ้อน</p>
+            </div>
+            <!-- Step 4 -->
+            <div class="flex flex-col items-center text-center group">
+              <div
+                class="w-16 h-16 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-400 mb-4 group-hover:border-softnix-primary group-hover:text-softnix-primary transition-all duration-300 shadow-sm group-hover:shadow-md">
+                <span data-lucide="file-check"></span>
+              </div>
+              <h3 class="font-bold text-slate-900 mb-1 text-lg">4. ตรวจสอบผลลัพธ์</h3>
+              <p class="text-sm text-slate-500">ระบบช่วยไฮไลท์จุดที่ต้องดู มั่นใจด้วย Confidence Score</p>
+            </div>
+            <!-- Step 5 -->
+            <div class="flex flex-col items-center text-center group">
+              <div
+                class="w-16 h-16 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-400 mb-4 group-hover:border-softnix-primary group-hover:text-softnix-primary transition-all duration-300 shadow-sm group-hover:shadow-md">
+                <span data-lucide="share-2"></span>
+              </div>
+              <h3 class="font-bold text-slate-900 mb-1 text-lg">5. ส่งต่อข้อมูล</h3>
+              <p class="text-sm text-slate-500">ส่งเข้า ERP, Database หรือ Export เป็น Excel ได้ในคลิกเดียว</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison" class="py-24 bg-softnix-dark text-white relative overflow-hidden">
+      <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-20 pointer-events-none">
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-softnix-accent rounded-full blur-3xl"></div>
+        <div class="absolute top-1/2 -left-24 w-72 h-72 bg-softnix-success rounded-full blur-3xl"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 font-display">Public Cloud vs. InsightOCR:
+            ความแตกต่างที่ตัดสินอนาคตข้อมูลองค์กร</h2>
+          <p class="text-blue-200 max-w-2xl mx-auto">
+            ตารางเปรียบเทียบจุดต่อจุด ทำไมองค์กรชั้นนำถึงย้ายจาก Cloud ทั่วไปมาสู่ Private AI ของ InsightOCR
+          </p>
+        </div>
+
+        <div
+          class="bg-slate-800/50 rounded-2xl border border-softnix-primary/30 overflow-hidden shadow-2xl backdrop-blur-sm">
+          <div
+            class="grid grid-cols-12 bg-slate-800/80 p-6 border-b border-softnix-primary/20 text-sm font-bold tracking-wider uppercase">
+            <div class="col-span-4 text-blue-200">Feature</div>
+            <div class="col-span-4 text-center text-softnix-warning">Public Cloud AI</div>
+            <div class="col-span-4 text-center text-softnix-success">Softnix InsightOCR</div>
+          </div>
+
+          <div class="divide-y divide-softnix-primary/20">
+            <!-- Data Privacy -->
+            <div class="grid grid-cols-12 p-6 items-center hover:bg-white/5 transition-colors">
+              <div class="col-span-4 font-medium text-slate-200 flex items-center gap-2">
+                <span data-lucide="lock" class="hidden md:inline w-4 h-4 text-slate-400"></span>
+                Data Privacy
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-slate-400">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-softnix-warning/15 flex items-center justify-center text-softnix-warning">
+                  <span data-lucide="x" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm">ข้อมูลถูกส่งไปประมวลผลบน Server สาธารณะ (Third-party)</span>
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-white">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center text-green-400">
+                  <span data-lucide="check" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm font-semibold">ข้อมูลไม่เคยออกจากองค์กร (On-Premise / Private Cloud)</span>
+              </div>
+            </div>
+
+            <!-- Compliance -->
+            <div class="grid grid-cols-12 p-6 items-center hover:bg-white/5 transition-colors">
+              <div class="col-span-4 font-medium text-slate-200 flex items-center gap-2">
+                <span data-lucide="shield-alert" class="hidden md:inline w-4 h-4 text-slate-400"></span>
+                Compliance
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-slate-400">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-softnix-warning/15 flex items-center justify-center text-softnix-warning">
+                  <span data-lucide="x" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm">เป็นกล่องดำ (Black Box) ไม่รู้ว่า AI เอาข้อมูลไปทำอะไรต่อ</span>
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-white">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center text-green-400">
+                  <span data-lucide="check" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm font-semibold">โปร่งใส ตรวจสอบย้อนหลังได้ทุกขั้นตอน (Full Audit Log)</span>
+              </div>
+            </div>
+
+            <!-- Cost Structure -->
+            <div class="grid grid-cols-12 p-6 items-center hover:bg-white/5 transition-colors">
+              <div class="col-span-4 font-medium text-slate-200 flex items-center gap-2">
+                <span data-lucide="coins" class="hidden md:inline w-4 h-4 text-slate-400"></span>
+                Cost Structure
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-slate-400">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-softnix-warning/15 flex items-center justify-center text-softnix-warning">
+                  <span data-lucide="x" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm">งบอาจบานปลาย (Pay-per-request)</span>
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-white">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center text-green-400">
+                  <span data-lucide="check" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm font-semibold">คุมงบประมาณได้คงที่ ไม่จำกัดจำนวนครั้ง (Flat Rate)</span>
+              </div>
+            </div>
+
+            <!-- Integration -->
+            <div class="grid grid-cols-12 p-6 items-center hover:bg-white/5 transition-colors">
+              <div class="col-span-4 font-medium text-slate-200 flex items-center gap-2">
+                <span data-lucide="network" class="hidden md:inline w-4 h-4 text-slate-400"></span>
+                Integration
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-slate-400">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-softnix-warning/15 flex items-center justify-center text-softnix-warning">
+                  <span data-lucide="x" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm">เชื่อมต่อยาก หากระบบภายในปิดกั้น Internet</span>
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-white">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center text-green-400">
+                  <span data-lucide="check" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm font-semibold">เชื่อมต่อระบบภายในได้ทันที รองรับ Database & Custom API</span>
+              </div>
+            </div>
+
+            <!-- Performance -->
+            <div class="grid grid-cols-12 p-6 items-center hover:bg-white/5 transition-colors">
+              <div class="col-span-4 font-medium text-slate-200 flex items-center gap-2">
+                <span data-lucide="zap" class="hidden md:inline w-4 h-4 text-slate-400"></span>
+                Performance
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-slate-400">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-softnix-warning/15 flex items-center justify-center text-softnix-warning">
+                  <span data-lucide="x" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm">ช้าและเสี่ยงล่ม หากอินเทอร์เน็ตมีปัญหา</span>
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-white">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center text-green-400">
+                  <span data-lucide="check" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm font-semibold">เสถียรและรวดเร็วระดับ Millisecond บนเครือข่ายภายใน</span>
+              </div>
+            </div>
+
+            <!-- Flexibility -->
+            <div class="grid grid-cols-12 p-6 items-center hover:bg-white/5 transition-colors">
+              <div class="col-span-4 font-medium text-slate-200 flex items-center gap-2">
+                <span data-lucide="layers" class="hidden md:inline w-4 h-4 text-slate-400"></span>
+                Flexibility
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-slate-400">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-softnix-warning/15 flex items-center justify-center text-softnix-warning">
+                  <span data-lucide="x" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm">ผูกขาดกับผู้ให้บริการรายเดียว ย้ายออกยาก</span>
+              </div>
+              <div class="col-span-4 flex items-center justify-start md:justify-center gap-3 text-white">
+                <div
+                  class="flex-shrink-0 w-6 h-6 rounded-full bg-green-500/20 flex items-center justify-center text-green-400">
+                  <span data-lucide="check" class="w-3 h-3"></span>
+                </div>
+                <span class="text-sm font-semibold">อิสระ เลือกใช้ OCR Engine ได้หลากหลาย (Multi-OCR Support)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="use-cases" class="py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+            ตอบโจทย์ทุกความท้าทายในแต่ละอุตสาหกรรม<br /><span
+              class="text-xl text-slate-500 font-normal block mt-2">(Tailored Solutions for Every Industry)</span></h2>
+          <p class="text-slate-600 max-w-2xl mx-auto">
+            ไม่ว่าธุรกิจของคุณจะซับซ้อนแค่ไหน InsightOCR
+            พร้อมเปลี่ยนเอกสารกองโตให้เป็นข้อมูลที่ขับเคลื่อนธุรกิจคุณได้อย่างแม่นยำ
+          </p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-8">
+          <div class="lg:w-1/3 space-y-2">
+            <button
+              class="usecase-tab w-full flex items-center p-4 rounded-xl transition-all duration-200 text-left bg-gradient-to-r from-softnix-accent to-softnix-success text-softnix-dark shadow-lg shadow-softnix-success/20 border border-softnix-success/40"
+              data-tab="0">
+              <div class="p-2 rounded-lg mr-4 bg-white/40">
+                <span data-lucide="factory"></span>
+              </div>
+              <span class="font-semibold text-softnix-dark">Manufacturing & Retail</span>
+              <span class="ml-auto" data-lucide="chevron-right"></span>
+            </button>
+            <button
+              class="usecase-tab w-full flex items-center p-4 rounded-xl transition-all duration-200 text-left bg-white text-slate-600 hover:bg-white/80 border border-slate-200"
+              data-tab="1">
+              <div class="p-2 rounded-lg mr-4 bg-slate-100 text-slate-500">
+                <span data-lucide="calculator"></span>
+              </div>
+              <span class="font-semibold">Finance & Accounting</span>
+            </button>
+            <button
+              class="usecase-tab w-full flex items-center p-4 rounded-xl transition-all duration-200 text-left bg-white text-slate-600 hover:bg-white/80 border border-slate-200"
+              data-tab="2">
+              <div class="p-2 rounded-lg mr-4 bg-slate-100 text-slate-500">
+                <span data-lucide="briefcase"></span>
+              </div>
+              <span class="font-semibold">Professional Services & Legal</span>
+            </button>
+            <button
+              class="usecase-tab w-full flex items-center p-4 rounded-xl transition-all duration-200 text-left bg-white text-slate-600 hover:bg-white/80 border border-slate-200"
+              data-tab="3">
+              <div class="p-2 rounded-lg mr-4 bg-slate-100 text-slate-500">
+                <span data-lucide="landmark"></span>
+              </div>
+              <span class="font-semibold">Government & Public Sector</span>
+            </button>
+            <button
+              class="usecase-tab w-full flex items-center p-4 rounded-xl transition-all duration-200 text-left bg-white text-slate-600 hover:bg-white/80 border border-slate-200"
+              data-tab="4">
+              <div class="p-2 rounded-lg mr-4 bg-slate-100 text-slate-500">
+                <span data-lucide="shopping-bag"></span>
+              </div>
+              <span class="font-semibold">SME & Social Commerce</span>
+            </button>
+          </div>
+
+          <div class="lg:w-2/3">
+            <!-- 1. Manufacturing & Retail -->
+            <div
+              class="bg-white rounded-2xl p-8 border border-slate-200 shadow-xl h-full flex flex-col justify-center usecase-panel"
+              data-tab-content="0">
+              <div class="flex items-center gap-4 mb-6">
+                <div class="p-3 bg-softnix-primary/10 rounded-xl text-softnix-primary">
+                  <span data-lucide="factory"></span>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-900">Manufacturing & Retail</h3>
+              </div>
+              <p class="text-sm font-bold text-softnix-primary uppercase tracking-wide mb-2">Focus:
+                การจัดการห่วงโซ่อุปทาน (Supply Chain) และการจัดซื้อ</p>
+              <div class="space-y-4 mb-6">
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                  <h4 class="font-bold text-slate-800 mb-1">Scenario: Automated 3-Way Matching</h4>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-2"><strong class="text-softnix-danger">Pain
+                      Point:</strong> การตรวจสอบเอกสารระหว่าง ใบสั่งซื้อ (PO), ใบรับสินค้า (GR), และใบแจ้งหนี้ (Invoice)
+                    ที่ต้องใช้คนเทียบทีละบรรทัด มักเกิดความผิดพลาดและล่าช้า</p>
+                  <p class="text-slate-600 text-sm leading-relaxed"><strong
+                      class="text-softnix-success">Solution:</strong> InsightOCR ใช้ฟีเจอร์ Cross-Document Validation
+                    จับคู่เลขที่ PO และตรวจสอบยอดเงินรวมข้ามเอกสารอัตโนมัติ หากข้อมูลไม่ตรงกัน ระบบจะแจ้งเตือนทันที
+                    ช่วยลดเวลาการตรวจสอบลงกว่า 70%</p>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">Purchase Orders</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">Invoices</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">Delivery Notes</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Finance & Accounting -->
+            <div
+              class="bg-white rounded-2xl p-8 border border-slate-200 shadow-xl h-full flex flex-col justify-center usecase-panel hidden"
+              data-tab-content="1">
+              <div class="flex items-center gap-4 mb-6">
+                <div class="p-3 bg-softnix-primary/10 rounded-xl text-softnix-primary">
+                  <span data-lucide="calculator"></span>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-900">Finance & Accounting</h3>
+              </div>
+              <p class="text-sm font-bold text-softnix-primary uppercase tracking-wide mb-2">Focus:
+                ความถูกต้องตามกฎระเบียบ (Compliance) และความรวดเร็ว</p>
+              <div class="space-y-4 mb-6">
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                  <h4 class="font-bold text-slate-800 mb-1">Scenario: Tax Invoice Processing & Compliance Check</h4>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-2"><strong class="text-softnix-danger">Pain
+                      Point:</strong> การคีย์ข้อมูลภาษีซื้อ/ภาษีขายเข้าระบบ ERP และการตรวจสอบความถูกต้องของ VAT
+                    ตามกฎหมาย</p>
+                  <p class="text-slate-600 text-sm leading-relaxed"><strong
+                      class="text-softnix-success">Solution:</strong> ระบบสกัดข้อมูลสำคัญ เช่น เลขประจำตัวผู้เสียภาษี,
+                    วันที่, และจำนวนเงิน พร้อมรัน Compliance Rules เพื่อตรวจสอบว่ายอด VAT เท่ากับ 7%
+                    ของยอดก่อนภาษีหรือไม่ ก่อนส่งข้อมูลเข้าสู่ระบบบัญชีผ่าน Webhook/API</p>
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">Tax Invoices</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">Receipts</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">Withholding Tax Certs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Professional Services & Legal -->
+            <div
+              class="bg-white rounded-2xl p-8 border border-slate-200 shadow-xl h-full flex flex-col justify-center usecase-panel hidden"
+              data-tab-content="2">
+              <div class="flex items-center gap-4 mb-6">
+                <div class="p-3 bg-softnix-primary/10 rounded-xl text-softnix-primary">
+                  <span data-lucide="briefcase"></span>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-900">Professional Services & Legal</h3>
+              </div>
+              <p class="text-sm font-bold text-softnix-primary uppercase tracking-wide mb-2">Focus:
+                การจัดการข้อมูลที่ไม่มีโครงสร้างตายตัว (Unstructured Data)</p>
+              <div class="space-y-4 mb-6">
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                  <h4 class="font-bold text-slate-800 mb-1">Scenario: Smart Contract Extraction</h4>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-2"><strong class="text-softnix-danger">Pain
+                      Point:</strong> การค้นหาวันที่ครบกำหนดสัญญา เงื่อนไขการปรับ
+                    หรือชื่อคู่สัญญาจากเอกสารจำนวนมากเพื่อทำสรุป</p>
+                  <p class="text-slate-600 text-sm leading-relaxed"><strong
+                      class="text-softnix-success">Solution:</strong> ใช้พลังของ LLM Integration และ Extraction Prompt
+                    ที่กำหนดเอง เพื่อ "อ่านและสรุป" ข้อมูลเชิงลึกจากสัญญาที่มีรูปแบบหลากหลาย เก็บข้อมูลสำคัญเช่น
+                    วันเริ่มสัญญา-วันสิ้นสุด และแจ้งเตือนเมื่อใกล้ครบกำหนด</p>
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">Contracts</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">NDAs</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">Service Agreements</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">MOUs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Government & Public Sector -->
+            <div
+              class="bg-white rounded-2xl p-8 border border-slate-200 shadow-xl h-full flex flex-col justify-center usecase-panel hidden"
+              data-tab-content="3">
+              <div class="flex items-center gap-4 mb-6">
+                <div class="p-3 bg-softnix-primary/10 rounded-xl text-softnix-primary">
+                  <span data-lucide="landmark"></span>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-900">Government & Public Sector</h3>
+              </div>
+              <p class="text-sm font-bold text-softnix-primary uppercase tracking-wide mb-2">Focus:
+                ความมั่นคงปลอดภัยของข้อมูล (Data Privacy) และงานสารบรรณ</p>
+              <div class="space-y-4 mb-6">
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                  <h4 class="font-bold text-slate-800 mb-1">Scenario: Secure Digital Archiving & Citizen Services</h4>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-2"><strong class="text-softnix-danger">Pain
+                      Point:</strong> การจัดการเอกสารราชการที่มีชั้นความลับและข้อมูลส่วนบุคคล (PDPA) จำนวนมหาศาล
+                    การค้นหาเอกสารเก่าทำได้ยาก และกังวลเรื่องข้อมูลรั่วไหลหากใช้ Cloud สาธารณะ</p>
+                  <p class="text-slate-600 text-sm leading-relaxed"><strong
+                      class="text-softnix-success">Solution:</strong> InsightOCR ตอบโจทย์ด้วย Private AI Stack
+                    ที่ติดตั้งแบบ Local/On-premise ได้ ข้อมูลประชาชนจะไม่หลุดออกนอก Server ของหน่วยงาน
+                    รองรับการสกัดข้อมูลจาก "หนังสือราชการ" และ "แบบฟอร์มคำร้อง" ภาษาไทยได้อย่างแม่นยำ
+                    ช่วยเปลี่ยนกองกระดาษเป็นฐานข้อมูลที่ค้นหาได้ทันที</p>
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">บัตรประชาชน</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">หนังสือราชการ (ครุฑ)</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">แบบฟอร์มคำร้อง</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">เอกสารจัดซื้อจัดจ้าง (e-GP)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. SME & Social Commerce -->
+            <div
+              class="bg-white rounded-2xl p-8 border border-slate-200 shadow-xl h-full flex flex-col justify-center usecase-panel hidden"
+              data-tab-content="4">
+              <div class="flex items-center gap-4 mb-6">
+                <div class="p-3 bg-softnix-primary/10 rounded-xl text-softnix-primary">
+                  <span data-lucide="shopping-bag"></span>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-900">SME & Social Commerce</h3>
+              </div>
+              <p class="text-sm font-bold text-softnix-primary uppercase tracking-wide mb-2">Focus: ความรวดเร็ว (Speed)
+                และการตรวจสอบยอดเงิน (Reconciliation)</p>
+              <div class="space-y-4 mb-6">
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                  <h4 class="font-bold text-slate-800 mb-1">Scenario: Instant Slip Verification & Order Fulfillment</h4>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-2"><strong class="text-softnix-danger">Pain
+                      Point:</strong> ร้านค้าออนไลน์เสียเวลามากกับการตรวจสลิปโอนเงิน (Fake Slips)
+                    และต้องมานั่งพิมพ์ชื่อ-ที่อยู่ลูกค้าจากภาพแคปหน้าจอ (Screenshots) ลงในระบบขนส่ง</p>
+                  <p class="text-slate-600 text-sm leading-relaxed"><strong
+                      class="text-softnix-success">Solution:</strong> ระบบสามารถอัปโหลดไฟล์ภาพ (JPG, PNG)
+                    จากแชทลูกค้าได้ทีละหลายไฟล์ เพื่อสกัดยอดเงิน วันที่ และเวลาโอน อัตโนมัติ พร้อมเทียบกับยอดออเดอร์
+                    (Cross-validation) นอกจากนี้ยังสามารถดึงที่อยู่จัดส่งจากภาพถ่ายหน้าจอแชท เพื่อ Export เป็นไฟล์
+                    CSV/Excel สำหรับพิมพ์ใบปะหน้าได้ทันที</p>
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">สลิปโอนเงินธนาคาร</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">ภาพแคปหน้าจอที่อยู่</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-50 border border-slate-100">
+                  <div class="w-2 h-2 rounded-full bg-softnix-success flex-shrink-0"></div>
+                  <span class="text-slate-700 font-medium text-sm">ใบสั่งซื้อสินค้า</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="py-24 bg-gradient-to-r from-softnix-accent/40 via-softnix-success/35 to-softnix-primary/30 relative overflow-hidden">
+      <div
+        class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-overlay">
+      </div>
+      <div class="absolute inset-0 bg-white/50"></div>
+      <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+        <h2 class="text-3xl md:text-5xl font-bold text-softnix-dark mb-6 font-display">เป็นเจ้าของ Private
+          AI<br />เพื่อจัดการเอกสารองค์กรอย่างมั่นใจ</h2>
+        <p class="text-xl text-slate-700 mb-10">
+          ยกระดับธุรกิจด้วย Softnix InsightOCR แพลตฟอร์มที่ให้คุณควบคุมข้อมูลได้เบ็ดเสร็จ 100% ลดความเสี่ยงข้อมูลรั่วไหล
+          พร้อมทีมงานมืออาชีพดูแลตลอดการใช้งาน
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="mailto:enterprise@softnix.co.th"
+            class="px-8 py-4 bg-gradient-to-r from-softnix-accent to-softnix-success text-softnix-dark font-bold rounded-lg transition-all shadow-lg hover:brightness-105 hover:shadow-softnix-success/40 text-lg border border-softnix-success/40">
+            ปรึกษาผู้เชี่ยวชาญ
+          </a>
+          <a href="#comparison"
+            class="px-8 py-4 bg-white/80 hover:bg-white text-softnix-dark border border-softnix-primary/40 font-bold rounded-lg transition-all text-lg">
+            ดูสเปกความปลอดภัย
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-softnix-dark text-white pt-20 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <div class="space-y-6">
+          <div class="flex items-center gap-3 font-display select-none">
+            <div class="flex items-baseline leading-none">
+              <span class="text-3xl font-bold text-white tracking-tight">Insight</span>
+              <span class="text-3xl font-bold text-[#F3903F] tracking-tight">OCR</span>
+            </div>
+            <div class="h-8 w-0.5 bg-slate-600 rounded-full mx-1"></div>
+            <div class="flex items-center">
+              <span class="text-xl font-bold text-softnix-primary tracking-wide">By Softnix</span>
+            </div>
+          </div>
+          <p class="text-blue-200 text-sm leading-relaxed">
+            ระบบสกัดข้อมูลเอกสารอัจฉริยะ เป็นหนึ่งใน Intelligence Application พัฒนาโดย Softnix Technology
+            ผู้นำด้าน Data และ AI Solution เราช่วยองค์กรไทยใช้พลังของ AI ได้อย่างเต็มประสิทธิภาพ
+            โดยไม่ต้องกังวลเรื่องความเป็นส่วนตัว ความปลอดภัย หรือการควบคุมข้อมูล
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-lg mb-6 text-white">Products</h4>
+          <ul class="space-y-3 text-blue-200 text-sm">
+            <li><a href="#features" class="hover:text-white transition-colors">Softnix Data Platform</a></li>
+            <li><a href="#solutions" class="hover:text-white transition-colors">Softnix Gen AI</a></li>
+            <li><a href="#use-cases" class="hover:text-white transition-colors">Softnix Logger</a></li>
+            <li><a href="#comparison" class="hover:text-white transition-colors">Servio</a></li>
+            <li><a href="#comparison" class="hover:text-white transition-colors">InsightOCR</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-lg mb-6 text-white">Contact Us</h4>
+          <ul class="space-y-4 text-blue-200 text-sm">
+            <li class="flex items-center gap-3">
+              <span data-lucide="mail" class="w-4 h-4"></span>
+              <a href="mailto:enterprise@softnix.co.th" class="hover:text-white">enterprise@softnix.co.th</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <span data-lucide="globe" class="w-4 h-4"></span>
+              <a href="https://www.softnix.co.th" target="_blank" rel="noreferrer"
+                class="hover:text-white">www.softnix.co.th</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-lg mb-6 text-white">พร้อมยกระดับองค์กร?</h4>
+          <a href="mailto:enterprise@softnix.co.th"
+            class="block w-full text-center bg-gradient-to-r from-softnix-accent to-softnix-success text-softnix-dark font-bold py-3 px-4 rounded-lg transition-all mb-4 flex items-center justify-center gap-2 border border-softnix-success/40 hover:brightness-105">
+            <span data-lucide="calendar" class="w-4 h-4"></span>
+            นัดหมาย Demo
+          </a>
+          <p class="text-xs text-blue-300 text-center">
+            พิสูจน์ระบบด้วยเอกสารจริงของคุณ
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-blue-900 text-center text-blue-400 text-xs">
+        <p>&copy; <span data-year></span> Softnix Technology Co., Ltd. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const navbar = document.getElementById('navbar');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuButton = document.getElementById('menuButton');
+      const menuOpenIcon = menuButton.querySelector('.menu-open');
+      const menuCloseIcon = menuButton.querySelector('.menu-close');
+      const navLinks = document.querySelectorAll('[data-close-menu]');
+      const tabs = document.querySelectorAll('.usecase-tab');
+      const panels = document.querySelectorAll('.usecase-panel');
+
+      const handleScroll = () => {
+        const scrolled = window.scrollY > 20;
+        navbar.classList.toggle('bg-white/90', scrolled);
+        navbar.classList.toggle('backdrop-blur-md', scrolled);
+        navbar.classList.toggle('shadow-md', scrolled);
+        navbar.classList.toggle('py-3', scrolled);
+        navbar.classList.toggle('py-5', !scrolled);
+      };
+
+      handleScroll();
+      window.addEventListener('scroll', handleScroll);
+
+      const setMenuState = (open) => {
+        mobileMenu.classList.toggle('hidden', !open);
+        menuOpenIcon.classList.toggle('hidden', open);
+        menuCloseIcon.classList.toggle('hidden', !open);
+      };
+
+      menuButton.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        setMenuState(isHidden);
+      });
+
+      navLinks.forEach(link => link.addEventListener('click', () => setMenuState(false)));
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const target = tab.getAttribute('data-tab');
+          tabs.forEach(btn => btn.classList.remove('bg-gradient-to-r', 'from-softnix-accent', 'to-softnix-success', 'text-softnix-dark', 'shadow-lg', 'shadow-softnix-success/20', 'border-softnix-success/40'));
+          tabs.forEach(btn => btn.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200'));
+          tab.classList.add('bg-gradient-to-r', 'from-softnix-accent', 'to-softnix-success', 'text-softnix-dark', 'shadow-lg', 'shadow-softnix-success/20', 'border', 'border-softnix-success/40');
+          tab.classList.remove('bg-white', 'text-slate-600', 'border-slate-200');
+
+          panels.forEach(panel => {
+            panel.classList.toggle('hidden', panel.getAttribute('data-tab-content') !== target);
+          });
+        });
+      });
+
+      const yearSpan = document.querySelector('[data-year]');
+      if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+
 </html>
